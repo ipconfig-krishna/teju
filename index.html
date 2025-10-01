@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>For Tejashree ❤️</title>
+<style>
+  body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+  }
+  .wrap {
+    max-width:420px;
+    width:100%;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items:center;
+    text-align:center;
+  }
+  h1 {
+    font-size:1.6rem;
+    margin:10px 0;
+  }
+  .photos {
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  .photos img {
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+  }
+  button {
+    background:#ff6b81;
+    border:none;
+    color:#fff;
+    padding:10px 16px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+  }
+  button:hover {
+    background:#ff3f5a;
+  }
+  .note {
+    font-size:0.95rem;
+    color:#ddd;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Navin ❤️ Tejashree</h1>
+  <div class="photos">
+    <img src="1.png" alt="Photo 1">
+    <img src="2.png" alt="Photo 2">
+    <img src="3.png" alt="Photo 3">
+  </div>
+  <button id="playBtn">Play Our Song 🎶</button>
+  <p class="note">Every smile of yours is my favorite memory. 💖</p>
+</div>
+
+<audio id="song" src="song.mp3" preload="none"></audio>
+
+<script>
+  const btn = document.getElementById("playBtn");
+  const song = document.getElementById("song");
+  btn.addEventListener("click", () => {
+    if(song.paused){
+      song.play();
+      btn.textContent = "Pause Song ⏸️";
+    } else {
+      song.pause();
+      btn.textContent = "Play Our Song 🎶";
+    }
+  });
+</script>
+</body>
+</html>
